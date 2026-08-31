@@ -1,16 +1,33 @@
-## Hi there 👋
+# Nirmal
 
-<!--
-**Nirmal2OO8/Nirmal2OO8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student. I build things I actually want to use.
 
-Here are some ideas to get you started:
+Most of my work lives closer to the desktop than the browser —
+local-first apps, offline-capable tools, software that doesn't
+phone home.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Projects
+
+**[BandAid](https://github.com/Nirmal2OO8/BandAid)** - Offline music library for audiophiles. Electron + React + SQLite + Discogs API.
+
+**[Reel-Candy](https://github.com/Nirmal2OO8/Reel-Candy)** - Retro movie & TV tracker with a Spotify Wrapped-style yearly recap. React + FastAPI + Supabase.
+
+---
+
+## Stack
+
+C · Java · Python · React · FastAPI · Electron · SQLite · JavaScript
+
+---
+
+## Currently
+
+Learning JavaScript properly, not just using it, understanding it.
+
+---
+
+## Elsewhere
+
+Big on music and film. The projects aren't a coincidence.
