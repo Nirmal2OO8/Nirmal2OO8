@@ -15,6 +15,7 @@ phone home.
 **[Reel-Candy](https://github.com/Nirmal2OO8/Reel-Candy)** - Retro movie & TV tracker with a Spotify Wrapped-style yearly recap. React + FastAPI + Supabase.
 
 **[Grimwatch](https://github.com/Nirmal2OO8/grimwatch)** - A terminal CLI for your markdown movie archive, with AI classification and recommendations.
+
 ---
 
 ## Stack
