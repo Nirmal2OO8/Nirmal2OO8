@@ -10,17 +10,17 @@ phone home.
 
 ## Projects
 
-**[BandAid](https://github.com/Nirmal2OO8/BandAid)** - Offline music library for audiophiles. Electron + React + SQLite + Discogs API.
+**[grimwatch](https://github.com/Nirmal2OO8/grimwatch)** [![PyPI](https://img.shields.io/pypi/v/grimwatch)](https://pypi.org/project/grimwatch/) — Terminal CLI for your markdown movie archive, with AI classification and recommendations. Python + Typer + Groq.
 
-**[Reel-Candy](https://github.com/Nirmal2OO8/Reel-Candy)** - Retro movie & TV tracker with a Spotify Wrapped-style yearly recap. React + FastAPI + Supabase.
+**[Reel-Candy](https://github.com/Nirmal2OO8/Reel-Candy)** — Retro movie & TV tracker with a Spotify Wrapped-style yearly recap. React + FastAPI + Supabase.
 
-**[Grimwatch](https://github.com/Nirmal2OO8/grimwatch)** - A terminal CLI for your markdown movie archive, with AI classification and recommendations.
+**[BandAid](https://github.com/Nirmal2OO8/BandAid)** — Offline music library for audiophiles. Electron + React + SQLite + Discogs API.
 
 ---
 
 ## Stack
 
-C · Java · Python · React · FastAPI · Electron · SQLite · JavaScript
+C · Java · Python · React · FastAPI · Electron · SQLite · JavaScript · Typer · Groq
 
 ---
 
